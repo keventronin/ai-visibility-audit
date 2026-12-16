@@ -1,0 +1,8 @@
+{
+  "name": "kevent-ai-visibility",
+  "owner": { "name": "Kevent Torres", "url": "https://keventtorres.com" },
+  "metadata": { "description": "Skill de auditoría de visibilidad en IA · comunidad.keventtorres.com" },
+  "plugins": [
+    { "name": "ai-visibility-audit", "source": "./", "description": "Auditoría AEO/GEO: ¿te recomienda la IA?", "version": "1.0.0" }
+  ]
+}

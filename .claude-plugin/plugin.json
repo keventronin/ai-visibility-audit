@@ -1,0 +1,10 @@
+{
+  "name": "ai-visibility-audit",
+  "version": "1.0.0",
+  "description": "Auditoría de visibilidad en IA (AEO/GEO): mide si una marca aparece cuando un cliente le pregunta a ChatGPT, Claude, Perplexity o Gemini, y entrega un plan para ganar esas menciones.",
+  "author": { "name": "Kevent Torres", "url": "https://keventtorres.com" },
+  "homepage": "https://comunidad.keventtorres.com/",
+  "repository": "https://github.com/keventronin/ai-visibility-audit",
+  "license": "MIT",
+  "keywords": ["aeo", "geo", "seo", "marketing", "ia", "español"]
+}
